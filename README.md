@@ -44,4 +44,4 @@ To contribute:
 
 Check out [the website](https://pdxosr.com/) to learn more about pdx osr!
 
-Coming up next: [PDX OSR CON III](https://pdxosr.com/events/osr-con-iii) — Sunday, October 11th, 2026 at the Oddfellows Lodge.
+Coming up next: [PDX OSR CON IV](https://pdxosr.com/events/osr-con-iv) — Sunday, February 7th, 2027 (9 AM – 10 PM) at Peninsula Odd Fellows Lodge ([Tabletop.Events](https://tabletop.events/conventions/pdx-osr-con-iv)).
